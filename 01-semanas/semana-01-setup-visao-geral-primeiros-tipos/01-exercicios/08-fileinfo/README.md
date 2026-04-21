@@ -14,6 +14,6 @@ Praticar pacote `os` e retorno de erro.
 
 ## Checklist
 
-- [ ] Usei `os.Stat`.
-- [ ] Tratei erro de arquivo inexistente.
-- [ ] Separei coleta de dados da impressao no terminal.
+- [x] Usei `os.Stat`.
+- [x] Tratei erro de arquivo inexistente.
+- [x] Separei coleta de dados da impressao no terminal.
