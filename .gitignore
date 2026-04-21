@@ -1,0 +1,16 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+coverage.out
+
+# Local/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
