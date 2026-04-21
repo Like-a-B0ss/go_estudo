@@ -13,6 +13,6 @@ Praticar o padrao `(valor, error)`.
 
 ## Checklist
 
-- [ ] Sei criar erro com `errors.New` ou `fmt.Errorf`.
-- [ ] Sei checar `if err != nil`.
-- [ ] Nao uso `panic` para erro esperado.
+- [x] Sei criar erro com `errors.New` ou `fmt.Errorf`.
+- [x] Sei checar `if err != nil`.
+- [x] Nao uso `panic` para erro esperado.

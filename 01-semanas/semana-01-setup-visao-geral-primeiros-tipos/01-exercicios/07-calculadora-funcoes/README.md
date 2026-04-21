@@ -14,6 +14,6 @@ Juntar funcoes, tipos numericos e tratamento de erro.
 
 ## Checklist
 
-- [ ] Cada operacao esta em uma funcao.
-- [ ] Divisao por zero retorna erro.
-- [ ] O `main` nao concentra toda a regra.
+- [x] Cada operacao esta em uma funcao.
+- [x] Divisao por zero retorna erro.
+- [x] O `main` nao concentra toda a regra.
