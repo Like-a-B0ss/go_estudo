@@ -4,9 +4,9 @@ import "fmt"
 
 func main() {
 
-	println("// =========================")
-	println("// If-else")
-	println("// =========================")
+	fmt.Println("// =========================")
+	fmt.Println("// If-else")
+	fmt.Println("// =========================")
 	var nota int = 59
 
 	fmt.Println("Nota: ", nota)
@@ -22,17 +22,17 @@ func main() {
 		fmt.Println("Insuficiente")
 	}
 
-	println("// =========================")
-	println("// For")
-	println("// =========================")
+	fmt.Println("// =========================")
+	fmt.Println("// For")
+	fmt.Println("// =========================")
 
 	for i := 0; i <= 10; i++ {
 		fmt.Println("Contagem: ", i)
 	}
 
-	println("// =========================")
-	println("// For com if")
-	println("// =========================")
+	fmt.Println("// =========================")
+	fmt.Println("// For com if")
+	fmt.Println("// =========================")
 
 	y := 0
 	for x := 0; x <= 10; x++ {
@@ -42,4 +42,14 @@ func main() {
 		}
 	}
 	fmt.Println("Soma total dos números pares: ", y)
+
+	fmt.Println("// =========================")
+	fmt.Println("// If com declaração de variável curta")
+	fmt.Println("// =========================")
+
+	if idade := 18; idade >= 18 {
+		fmt.Println("Você é maior de idade.")
+	} else if idade >= 17 {
+		fmt.Println("Você é menor de idade.")
+	}
 }

@@ -13,6 +13,6 @@ Praticar `if`, `else`, `for` e condicoes.
 
 ## Checklist
 
-- [ ] Sei escrever `if/else`.
-- [ ] Sei usar `for` como loop principal de Go.
-- [ ] Sei combinar condicoes booleanas.
+- [x] Sei escrever `if/else`.
+- [x] Sei usar `for` como loop principal de Go.
+- [x] Sei combinar condicoes booleanas.

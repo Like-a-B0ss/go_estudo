@@ -14,6 +14,6 @@ Praticar funcoes, parametros e multiplos retornos.
 
 ## Checklist
 
-- [ ] Sei declarar funcao.
-- [ ] Sei passar parametros.
-- [ ] Sei retornar mais de um valor.
+- [x] Sei declarar funcao.
+- [x] Sei passar parametros.
+- [x] Sei retornar mais de um valor.
